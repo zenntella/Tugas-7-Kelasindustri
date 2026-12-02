@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fridilan Gilang Wardana | Kontak</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Fridilan Gilang Wardana</h1>
+
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="kakulator.html">Kalkulator</a></li>
+            </ul>
+
+            <button id="tombol-tema" class="tombol-tema" type="button">
+                Mode Gelap
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bagian">
+            <div class="kartu form-kontak">
+
+                <h2>Hubungi Saya</h2>
+
+                <p>
+                    Silakan isi formulir berikut untuk mengirim pesan.
+                </p>
+
+                <form id="form-kontak">
+
+                    <label for="nama">Nama</label>
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama"
+                        required
+                    >
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Masukkan email"
+                        required
+                    >
+
+                    <label for="pesan">Pesan</label>
+                    <textarea
+                        id="pesan"
+                        maxlength="300"
+                        placeholder="Tulis pesan maksimal 300 karakter"
+                        required
+                    ></textarea>
+
+                    <p id="hitung-karakter">0/300 karakter</p>
+
+                    <button type="submit" class="tombol">
+                        Kirim Pesan
+                    </button>
+
+                    <p id="status-kontak"></p>
+
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; ZENNTELLA 2K26. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>

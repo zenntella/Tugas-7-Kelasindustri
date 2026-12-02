@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai Rapor</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Fridilan Gilang Wardana</h1>
+
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="kalkulator.html">Kalkulator</a></li>
+            </ul>
+
+            <button id="tombol-tema" class="tombol-tema" type="button">
+                Mode Gelap
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bagian kalkulator-layout">
+
+            <div class="kartu">
+                <h2>Kalkulator Nilai Rapor</h2>
+
+                <p>Masukkan nilai untuk menghitung rata-rata.</p>
+
+                <form id="form-kalkulator">
+
+                    <label for="nama-siswa">Nama Siswa</label>
+                    <input type="text" id="nama-siswa" required>
+
+                    <label for="kelas-siswa">Kelas</label>
+                    <input type="text" id="kelas-siswa" required>
+
+                    <label for="nilai-tugas">Nilai Tugas</label>
+                    <input type="number" id="nilai-tugas" min="0" max="100" required>
+
+                    <label for="nilai-uts">Nilai UTS</label>
+                    <input type="number" id="nilai-uts" min="0" max="100" required>
+
+                    <label for="nilai-uas">Nilai UAS</label>
+                    <input type="number" id="nilai-uas" min="0" max="100" required>
+
+                    <label for="kehadiran">Kehadiran (%)</label>
+                    <input type="number" id="kehadiran" min="0" max="100" required>
+
+                    <button type="submit" class="tombol">
+                        Hitung Nilai
+                    </button>
+
+                    <p id="pesan-error"></p>
+
+                </form>
+            </div>
+
+            <div class="kartu">
+                <h2>Hasil Perhitungan</h2>
+
+                <p id="hasil-nama">Nama siswa</p>
+                <p id="hasil-kelas">Kelas</p>
+
+                <div class="nilai-besar">
+                    <span>Nilai Rata-rata</span>
+                    <strong id="hasil-rata">-</strong>
+                </div>
+
+                <p>Predikat:
+                    <strong id="hasil-predikat">-</strong>
+                </p>
+
+                <p>Status KKM:
+                    <strong id="hasil-status">-</strong>
+                </p>
+
+                <p>Kehadiran:
+                    <strong id="hasil-hadir">-</strong>
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; ZENNTELLA 2K26. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>

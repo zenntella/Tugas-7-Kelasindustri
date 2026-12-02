@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fridilan Gilang Wardana | Proyek</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Fridilan Gilang Wardana</h1>
+
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="kakulator.html">Kalkulator</a></li>
+            </ul>
+
+            <button id="tombol-tema" class="tombol-tema" type="button">
+                Mode Gelap
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bagian">
+
+            <div class="kartu">
+                <h2>Proyek Saya</h2>
+
+                <p>
+                    Berikut adalah beberapa proyek yang telah saya
+                    kerjakan selama mempelajari HTML, CSS, dan JavaScript.
+                    Pilih kategori untuk melihat proyek berdasarkan
+                    bahasa pemrograman.
+                </p>
+            </div>
+
+            <div class="filter">
+                <button class="tombol-filter aktif" data-filter="Semua">
+                    Semua
+                </button>
+
+                <button class="tombol-filter" data-filter="HTML">
+                    HTML
+                </button>
+
+                <button class="tombol-filter" data-filter="CSS">
+                    CSS
+                </button>
+
+                <button class="tombol-filter" data-filter="JavaScript">
+                    JavaScript
+                </button>
+            </div>
+
+            <div id="daftar-proyek" class="grid-proyek"></div>
+
+            <p id="jumlah-proyek"></p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; ZENNTELLA 2K26. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
